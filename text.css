@@ -1,0 +1,93 @@
+#word{
+  background: rgba(114, 3, 70, 0.959);
+  height:60px;
+  border-radius: 10px;
+  margin:20px;
+}
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    
+    color:white;
+}
+.dress1,.dress2,.dress3,.dress4,.dress5,.dress6,.dress7,.dress8,.dress9,.dress10{
+    border:solid rgb(200, 193, 203);
+    width:250px;
+    border-radius: 20px;
+    margin: 2px;
+    display: inline-block;
+    
+}
+.photos1 div{
+  transition:box-shadow 0.01s;
+  margin:10px ;
+}
+.photos1 div:hover{
+  height: 422px;
+  
+  box-shadow: 7px 7px 7px 7px rgba(114, 3, 70, 0.959);
+}
+
+#word1,#word2,#word3,#word4,#word5,#word6,#word7,#word8,#word9,#word10{
+    text-align: center;
+}
+#photo1,#photo2,#photo3,#photo4,#photo5,#photo6,#photo7,#photo8,#photo9,#photo10{
+    width:200px;
+    height: 300px;
+    margin:10px 10px;
+}
+.photos1,.photo2{
+    text-align: center;
+    color: rgba(114, 3, 70, 0.959);
+
+}
+#btn1,#btn2,#btn3,#btn4,#btn5,#btn6,#btn7,#btn8,#btn9,#btn10 {
+        padding: 1px 10px;
+        position: relative;
+        bottom: 6px;
+        background: rgba(114, 3, 70, 0.959);
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 6px;
+        font-size: 21px;
+        
+}
+.container,#container2,#container3,#container4,#container5,#container6,#container7,#container8,#container9,#container10{
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(58, 47, 47, 0.5);
+        justify-content: center;
+        align-items: center;
+        
+}
+     
+#modal-content,#ph2,#ph3,#ph4,#ph5,#ph6,#ph7,#ph8,#ph9,#ph10{
+        background:rgba(114, 3, 70, 0.959) ;
+        height: 500px;
+        width:900px;
+        border-radius: 20px;
+        direction: rtl;
+        color:white;
+}
+#modal-content h3,#ph2 h3,#ph3 h3,#ph4 h3,#ph5 h3,#ph6 h3,#ph7 h3,#ph8 h3,#ph9 h3,#ph10 h3{
+        direction:ltr ;
+        position:relative;
+        bottom:400px;
+        padding: 10px 10px;
+}
+.close {
+        float: right;
+        font-size: 20px;
+        cursor: pointer;
+        color: rgba(114, 3, 70, 0.959);
+}
+#ph3 img,#ph4 img,#ph5 img,#ph6 img,#ph7 img,#ph8 img,#ph9 img,#ph10 img{
+    width:300px;
+    height: 450px;
+    margin:10px 10px;
+}
